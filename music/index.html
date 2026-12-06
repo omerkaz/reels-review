@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="reel-forge scripts/music-page.mjs">
+<title>Sound beds · calm-explainer</title>
+<style>
+  @font-face { font-family: "Inter"; src: url("../assets/vsl/fonts/Inter-Variable.ttf?v=97d4f3722d") format("truetype"); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: "League Gothic"; src: url("../assets/dht-landing/fonts/LeagueGothic-Variable.ttf?v=3eb1851064") format("truetype"); font-weight: 400; font-display: swap; }
+  :root { --navy: #0b1220; --line: rgba(232, 238, 248, 0.10); --text: #e8eef8; --dim: rgba(232, 238, 248, 0.62); --green: #7eda57; --amber: #f2a93b; }
+  * { box-sizing: border-box; }
+  html { background: var(--navy); color: var(--text); font: 400 16px/1.5 "Inter", system-ui, sans-serif; }
+  body { margin: 0; padding: 48px clamp(16px, 4vw, 56px) 64px; max-width: 1460px; margin-inline: auto; }
+  h1, h2, h3 { font-family: "League Gothic", "Impact", sans-serif; font-weight: 400; letter-spacing: 0.03em; margin: 0; line-height: 0.95; }
+  h1 { font-size: clamp(56px, 8vw, 104px); } h1 span { color: var(--green); }
+  .lede { color: var(--dim); max-width: 70ch; margin: 14px 0 0; }
+  .chosen { margin: 14px 0 0; max-width: 70ch; } .chosen strong { color: var(--green); font-weight: 600; }
+  .opts { margin: 22px 0 0; color: var(--dim); font-size: 14px; display: flex; align-items: center; gap: 10px; }
+  .opts input { accent-color: var(--green); width: 16px; height: 16px; }
+  .grid { display: grid; grid-template-columns: 220px repeat(5, minmax(0, 1fr)); gap: 0 20px; margin-top: 40px; }
+  .colhead { position: sticky; top: 0; z-index: 2; background: var(--navy); padding: 14px 0 16px; border-bottom: 1px solid var(--line); }
+  .colhead h2 { font-size: 44px; } .colhead h2 b { font-weight: 400; color: var(--green); }
+  .colhead p { margin: 6px 0 0; color: var(--dim); font-size: 14px; line-height: 1.35; }
+  .rowhead { padding: 26px 0; border-bottom: 1px solid var(--line); } .rowhead h3 { font-size: 40px; }
+  .rowhead p { margin: 8px 0 0; color: var(--dim); font-size: 14px; }
+  .cell { padding: 26px 0; border-bottom: 1px solid var(--line); }
+  .none { aspect-ratio: 9 / 16; border: 1px dashed var(--line); border-radius: 14px; display: grid; place-items: center; color: var(--dim); font-size: 13px; }
+  video { display: block; width: 100%; aspect-ratio: 9 / 16; background: #000; border-radius: 14px; outline: 2px solid transparent; outline-offset: 3px; transition: outline-color 0.15s; }
+  .final video { outline-color: rgba(126, 218, 87, 0.35); } video.playing { outline-color: var(--green); }
+  .meta { margin-top: 10px; font-size: 13px; color: var(--dim); font-variant-numeric: tabular-nums; }
+  .meta strong { color: var(--text); font-weight: 600; } .tag { color: var(--green); font-weight: 600; }
+  footer { margin-top: 48px; color: var(--dim); font-size: 13px; max-width: 80ch; } footer p { margin: 0 0 8px; }
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 10px; }
+    .corner { display: none; } .colhead h2 { font-size: 30px; } .colhead p { font-size: 12px; }
+    .rowhead { grid-column: 1 / -1; padding: 22px 0 0; border-bottom: 0; } .cell { padding: 12px 0 22px; }
+  }
+</style>
+<style>a[data-local-only]{text-decoration:none;cursor:default;opacity:.55}</style>
+</head>
+<body>
+<header>
+  <h1>Sound beds <span>·</span> calm-explainer</h1>
+  <p class="lede">Every reel under every bed of the calm-explainer preset, with the same cues, so only the music changes:
+    the bed sits 15 LU under the voice and ducks while it speaks, and every mix is
+    −14 LUFS with a true peak at or under −1 dBTP.
+    Playing one video pauses the others.</p>
+  <p class="chosen"><strong>Rotation:</strong> C → F → E → D → A → C, in posting order, never the same
+    bed twice in a row. So far: Same Hormones, Different Hair → C, What Happened Three Months Ago? → A, The Security Guards → C. The next reel gets F.</p>
+  <label class="opts"><input type="checkbox" id="sync" checked> When you switch beds in a row, start from the same moment</label>
+</header>
+
+<main class="grid" id="grid">
+  <div class="colhead corner"></div>
+  <div class="colhead"><h2>Bed <b>C</b></h2><p>Discover · warm documentary: piano and strings, hopeful (85 BPM)</p></div>
+  <div class="colhead"><h2>Bed <b>F</b></h2><p>Daniel &#38; Me · meditative: piano over synth pads (81 BPM)</p></div>
+  <div class="colhead"><h2>Bed <b>E</b></h2><p>Classical vibes 3 · hopeful film score: piano and strings (76 BPM)</p></div>
+  <div class="colhead"><h2>Bed <b>D</b></h2><p>Relaxation 07 · ambient, reflective: soft piano and electric guitar (92 BPM)</p></div>
+  <div class="colhead"><h2>Bed <b>A</b></h2><p>Forest Mist Whispers · calm, hopeful ambient: soft piano over synth pads (80 BPM)</p></div>
+
+  <div class="rowhead"><h3>Same Hormones, Different Hair</h3><p>v2 · logged with bed C</p></div>
+  <div class="cell final"><video controls playsinline preload="metadata" data-row="same-hormones-different-hair" poster="../assets/reels-3d/same-hormones-different-hair/renders/same-hormones-3d-v2-poster.jpg?v=3981d9a457" src="../assets/reels-3d/same-hormones-different-hair/renders/same-hormones-3d-v2-final-web.mp4?v=250fff42cd"></video><div class="meta"><b class="tag">posted mix</b> <strong>−14.0 LUFS</strong> · true peak −1.5 dBTP · LRA 3.1</div></div>
+  <div class="cell"><video controls playsinline preload="metadata" data-row="same-hormones-different-hair" poster="../assets/reels-3d/same-hormones-different-hair/renders/same-hormones-3d-v2-poster.jpg?v=3981d9a457" src="../assets/reels-3d/_sound/auditions/cluster-candidates/same-hormones-different-hair-bed-f.mp4?v=ce731e83bd"></video><div class="meta"><strong>−14.0 LUFS</strong> · true peak −1.6 dBTP · LRA 3.1</div></div>
+  <div class="cell"><video controls playsinline preload="metadata" data-row="same-hormones-different-hair" poster="../assets/reels-3d/same-hormones-different-hair/renders/same-hormones-3d-v2-poster.jpg?v=3981d9a457" src="../assets/reels-3d/_sound/auditions/cluster-candidates/same-hormones-different-hair-bed-e.mp4?v=aa71716b33"></video><div class="meta"><strong>−14.0 LUFS</strong> · true peak −1.6 dBTP · LRA 3.1</div></div>
+  <div class="cell"><video controls playsinline preload="metadata" data-row="same-hormones-different-hair" poster="../assets/reels-3d/same-hormones-different-hair/renders/same-hormones-3d-v2-poster.jpg?v=3981d9a457" src="../assets/reels-3d/_sound/auditions/cluster-candidates/same-hormones-different-hair-bed-d.mp4?v=5d4a3a4a32"></video><div class="meta"><strong>−14.0 LUFS</strong> · true peak −1.5 dBTP · LRA 3.1</div></div>
+  <div class="cell"><video controls playsinline preload="metadata" data-row="same-hormones-different-hair" poster="../assets/reels-3d/same-hormones-different-hair/renders/same-hormones-3d-v2-poster.jpg?v=3981d9a457" src="../assets/reels-3d/_sound/auditions/v2/same-hormones-different-hair-bed-a.mp4?v=5ffce50a6e"></video><div class="meta"><strong>−14.0 LUFS</strong> · true peak −1.6 dBTP · LRA 3.1</div></div>
+
+  <div class="rowhead"><h3>The Security Guards</h3><p>v2 · logged with bed C</p></div>
+  <div class="cell final"><video controls playsinline preload="metadata" data-row="security-guards" poster="../assets/reels-3d/security-guards/renders/security-guards-3d-v2-poster.jpg?v=92da352bb7" src="../assets/reels-3d/security-guards/renders/security-guards-3d-v2-final-web.mp4?v=1dc32e82a0"></video><div class="meta"><b class="tag">posted mix</b> <strong>−14.1 LUFS</strong> · true peak −1.7 dBTP · LRA 2.3</div></div>
+  <div class="cell"><div class="none">not auditioned</div></div>
+  <div class="cell"><div class="none">not auditioned</div></div>
+  <div class="cell"><div class="none">not auditioned</div></div>
+  <div class="cell"><video controls playsinline preload="metadata" data-row="security-guards" poster="../assets/reels-3d/security-guards/renders/security-guards-3d-v2-poster.jpg?v=92da352bb7" src="../assets/reels-3d/_sound/auditions/v2/security-guards-bed-a.mp4?v=6cec5b6b1f"></video><div class="meta"><strong>−14.0 LUFS</strong> · true peak −1.6 dBTP · LRA 2.4</div></div>
+
+  <div class="rowhead"><h3>What Happened Three Months Ago?</h3><p>v2 · logged with bed A</p></div>
+  <div class="cell"><video controls playsinline preload="metadata" data-row="three-months-ago" poster="../assets/reels-3d/three-months-ago/renders/three-months-ago-3d-v2-poster.jpg?v=397583452e" src="../assets/reels-3d/_sound/auditions/v2/three-months-ago-bed-c.mp4?v=fe1523fc54"></video><div class="meta"><strong>−14.0 LUFS</strong> · true peak −3.7 dBTP · LRA 2.7</div></div>
+  <div class="cell"><div class="none">not auditioned</div></div>
+  <div class="cell"><div class="none">not auditioned</div></div>
+  <div class="cell"><div class="none">not auditioned</div></div>
+  <div class="cell final"><video controls playsinline preload="metadata" data-row="three-months-ago" poster="../assets/reels-3d/three-months-ago/renders/three-months-ago-3d-v2-poster.jpg?v=397583452e" src="../assets/reels-3d/three-months-ago/renders/three-months-ago-3d-v2-final-web.mp4?v=9fed468e91"></video><div class="meta"><b class="tag">posted mix</b> <strong>−14.0 LUFS</strong> · true peak −3.7 dBTP · LRA 2.7</div></div>
+</main>
+
+<footer>
+  <p>Music: C “Discover” by Eugenio Mininni, F “Daniel &#38; Me” by Eugenio Mininni, E “Classical vibes 3” by Grigoriy Nuzhny, D “Relaxation 07” by Lily J, A “Forest Mist Whispers” by Alejandro Magaña (A. M.), under Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree), checked 2026-12-06. It is mixed into these review videos only; the tracks are not offered here on their own.</p>
+  <p>Sound effects: synthesised for the series. Voices: Gemini TTS.</p>
+</footer>
+
+<script>
+  (function () {
+    var vids = Array.prototype.slice.call(document.querySelectorAll("video"));
+    var sync = document.getElementById("sync");
+    var lastInRow = {};
+    vids.forEach(function (v) {
+      v.addEventListener("play", function () {
+        var prev = lastInRow[v.dataset.row];
+        if (sync.checked && prev && prev !== v && prev.currentTime > 0 && prev.currentTime < prev.duration - 0.1 &&
+            Math.abs(v.currentTime - prev.currentTime) > 0.25) {
+          v.currentTime = prev.currentTime;
+        }
+        vids.forEach(function (o) { if (o !== v && !o.paused) o.pause(); });
+        lastInRow[v.dataset.row] = v;
+        v.classList.add("playing");
+      });
+      v.addEventListener("pause", function () { v.classList.remove("playing"); });
+      v.addEventListener("ended", function () { v.classList.remove("playing"); });
+    });
+  })();
+</script>
+</body>
+</html>
